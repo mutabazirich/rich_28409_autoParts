@@ -1,0 +1,16 @@
+-- Project: Automotive Spare Parts Inventory, Purchasing, Sales and Vehicle Compatibility Management System
+-- Student: [YOUR FULL NAME]
+-- Student ID: [YOUR STUDENT ID]
+-- Group: [YOUR GROUP]
+-- Phase: [PHASE]
+-- Script: [SCRIPT NAME]
+-- Purpose: [WHAT THIS SCRIPT DOES]
+-- Database: Oracle Database 21c
+-- Target PDB: [PROJECT PDB NAME]
+-- Date: [YYYY-MM-DD]
+--
+-- IMPORTANT:
+-- 1. Connect to the intended project PDB, not CDB$ROOT.
+-- 2. Verify the current user and container before executing.
+-- 3. Never store passwords in this file.
+-- 4. Record expected and actual test results.
